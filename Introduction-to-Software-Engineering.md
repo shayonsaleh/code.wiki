@@ -8,11 +8,11 @@ One can surmise much about the state of software engineering in 2018 from the pe
 Interestingly and, depending on one's mood, annoyingly, this definition is a tautology. One could equate "engineering" to be the "systematic application of scientific and technological knowledge, methods, and experience to the design, implementation, testing, and documentation of _some thing_", and, for us, that thing is software. Let's separate out the two concepts to tease out a better definition.
 
 ## What is Engineering?
-Let's break down our definition of engineering so it's easy to understand:
+Let's break down the IEEE's definition of engineering so it's easy to understand:
 
 _Systematic application..._
 
-Application is simply the "act of doing something" so the "systematic" version is the "act of doing something with some organization". Engineering should not be haphazard or error-prone. We will discuss the ethics of engineering later, but, you are responsible for what you build. By keeping our process standardized and methodical, we reduce the chance of error and increase productivity - two key metrics that, throughout their career, will follow any engineer closer than their backside.
+Application is the "act of doing something" so the "systematic" version is simply the "act of doing something with some organization". Engineering should not be haphazard or error-prone. We will discuss the ethics of engineering later, but, you are responsible for what you build. By keeping our process standardized and methodical, we reduce the chance of error and increase productivity - two key metrics that, throughout their career, will follow any engineer closer than their backside.
 
 _...of scientific and technological knowledge, methods, and experience..._
 
@@ -32,9 +32,14 @@ The answer to each question:
 * How do we know the solution works once it is built? *Validate the implementation.*
 * How do others learn about the solution? *Document the above."
 
-For each of these four concrete tasks, we want our processes to follow the modifiers above. We want to design in an organized manner while applying scientific principles we know to succeed. We want to implement designs in an organized manner while applying scientific principles we know to succeed. We want to validate implementations in an organized manner while applying scientific principles we know to succeed. And lastly, we want to document the whole process in an organized manner while applying scientific principles we know to succeed.
+For each of these four concrete tasks, we want to attach the modifiers above to our answers. 
 
-And lastly,
+We want to design in an organized manner while applying scientific principles we know to succeed.
+We want to implement designs in an organized manner while applying scientific principles we know to succeed. 
+We want to validate implementations in an organized manner while applying scientific principles we know to succeed. 
+And lastly, we want to document the whole process in an organized manner while applying scientific principles we know to succeed.
+
+Finally,
 
 _...of some thing._
 
