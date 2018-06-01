@@ -50,4 +50,31 @@ This can be anything! For us, that thing is software.
 
 ## What is software?
 
-abcd
+Software has become a ubiquitous word in western society over the past few decades with the rise of the personal computer. Yet, defining "software" can be tricky because of how widely the term is used in a variety of ways. I find defining software difficult without first defining its counterpart "hardware". 
+
+"Hardware" is the physical components that make up a computer system. This is your monitor, your keyboard, your favorite mouse. This is also a computers CPU, memory drives, usb ports. In comparison, "software" is a much more abstract concept. Some define software as "the programs and other operating information used by a computer". So then what is a "software program"?
+
+At the most fundamental level, a software program is a set of instructions that when executed performs a special task. This definition is far too abstract and general, so let's provide some concrete examples. Popular software programs include:
+- Word Processors (Microsoft Office Word, Google Docs)
+- Spreadsheets (Microsoft Excel, Google Sheets)
+- Web Browser (Google Chrome, Mozilla Firefox, Safari)
+- Web Apps & Mobile Apps
+- Video Games
+- Video Players (Quicktime Player, VLC)
+
+Some non-obvious examples of software programs include:
+- Operating Systems (Windows 10, MacOS)
+- Embedded Programs (The software that runs your graphing calculator)
+- Utility Programs (Task Manager, Activity Monitor)
+
+These examples may condition a reader to see most software as 1) products sold by software companies and 2) something complex that requires the hard work of many people to fully build. Both of these attributes of common software programs disguise how simple a software program can be! Examples of simple software programs:
+
+- A program that given a number, returns that number + 1.
+- A program that outputs the text "Hello!" to a screen.
+- A program that tells you how many vowels in a word.
+- A program that plays an alarm noise everyday at 8AM.
+
+Lastly, here are some things that are not software:
+- The internet. We will discuss this later in detail, but the internet is a massive network that relies on a combination of software and hardware. There are definitely programs written that only work in conjunction with the internet, but the internet itself is not a program.
+- Computer data. If you store your personal information on your computer's hard drive, the info alone is not software. Remember a program must "execute" to perform some function. You may have computer software to lock and hide your data ("data encryption") or software to read data (for instance, the software that figures out what files are stored on a USB drive), but the physical data by itself does not constitute software.
+- Programming Languages. If you've heard of programming languages like "Java" or "Python", it's very easy to store them away in your mind as "software for software developers".
