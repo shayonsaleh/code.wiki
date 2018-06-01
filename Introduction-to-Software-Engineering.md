@@ -36,9 +36,9 @@ For each of these four concrete tasks, we want to attach the modifiers above to 
 
 **We want to design in an organized manner while applying scientific principles we know to succeed.**
 
-**We want to implement designs in an organized manner while applying scientific principles we know to succeed. **
+**We want to implement designs in an organized manner while applying scientific principles we know to succeed.**
 
-**We want to validate implementations in an organized manner while applying scientific principles we know to succeed. **
+**We want to validate implementations in an organized manner while applying scientific principles we know to succeed.**
 
 **And lastly, we want to document the whole process in an organized manner while applying scientific principles we know to succeed.**
 
