@@ -23,6 +23,7 @@
 * Algorithmic Tools
   * Complexity
   * Recursion
+  * Bit Manipulation
 * Basic Algorithms
   * Sorting
   * Searching
