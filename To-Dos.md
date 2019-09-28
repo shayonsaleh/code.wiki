@@ -8,5 +8,23 @@
 * History
   * Stub
 * Hello World
-  * Languages: Javascript, Swift, Python, Java, C++, Ruby, Rust, Elixir, Scala, R
+  * Languages: Python, Java, Javascript, Ruby, Golang, C++
+* Primitive Types
+  * Boolean
+  * Int
+  * Char
+  * Float
+  * String
+  * Null/None
+* Data Structures
+  * Lists, Tuples
+  * Sets
+  * Dicts/Maps
+* Algorithmic Tools
+  * Complexity
+  * Recursion
+* Basic Algorithms
+  * Sorting
+  * Searching
+
 
